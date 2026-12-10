@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-03",
+    "base": "USD",
+    "quote": "JPY",
+    "rate": 160.85
+  },
+  {
+    "date": "2026-12-03",
+    "base": "USD",
+    "quote": "IDR",
+    "rate": 18390
+  },
+  {
+    "date": "2026-12-03",
+    "base": "JPY",
+    "quote": "IDR",
+    "rate": 114.33
+  },
+  {
+    "date": "2026-12-03",
+    "base": "EUR",
+    "quote": "IDR",
+    "rate": 19993
+  },
+  {
+    "date": "2026-12-03",
+    "base": "MYR",
+    "quote": "IDR",
+    "rate": 4424.77
+  }
+]
